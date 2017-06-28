@@ -15,7 +15,7 @@
 
 For more details refer [BCM2835 ARM Peripherals](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
 
-To have a better understanding of this project, Please read [TOS on QEMU] (https://github.com/yeqingyan/tos_tos/wiki/Guide-to-compile-install-TOS-on-QEMU) authored by [Alan Yan](https://github.com/yeqingyan)
+To have a better understanding of this project, Please read [TOS on QEMU](https://github.com/yeqingyan/tos_tos/wiki/Guide-to-compile-install-TOS-on-QEMU) authored by [Alan Yan](https://github.com/yeqingyan)
 
 Simulator looks like below:
 [[Initial.png]]
