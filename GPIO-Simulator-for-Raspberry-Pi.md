@@ -15,6 +15,7 @@ Welcome to the GPIO_Simulator wiki!
 * Output send a digital value out from the Raspberry Pi, for example switching an LED ON/OFF
 
 For more details on chip refer https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf
+
 Simulator looks like below:
-[[pulldown.jpg]]
+[[Initial.png]]
 
