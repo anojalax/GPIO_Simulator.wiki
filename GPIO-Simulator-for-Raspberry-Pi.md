@@ -14,14 +14,15 @@ Welcome to the GPIO_Simulator wiki!
 * Inputs read a digital value into the Raspberry Pi, for example pressing a switch
 * Output send a digital value out from the Raspberry Pi, for example switching an LED ON/OFF
 
-For more details on chip refer https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf
+For more details refer [BCM2835 ARM Peripherals](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
+
+To have a better understanding of this project, Please read [TOS on QEMU](https://github.com/yeqingyan/tos_tos/wiki/Guide-to-compile-install-TOS-on-QEMU)
 
 Simulator looks like below:
 [[Initial.png]]
 
 # Coding Pi in C:
-   I suppose the reader have a little knowledge on Operating System. The below file can be edited as per your desire to reflect changes in the simulator.
-https://github.com/anojalax/tos_tos/blob/master/source/gpio.c
+   I assume that the reader have a little knowledge on Operating System. The [file](https://github.com/anojalax/tos_tos/blob/master/source/gpio.c) can be edited as per your desire to reflect changes in the simulator.
 
 Sample Code:
 
@@ -49,6 +50,6 @@ Sample Code:
 
      ~/qemu-tos/arm-softmmu/qemu-system-arm -s -M raspi -cpu arm1176 -kernel kernel.img -device usb-kbd -monitor stdio
 
-You can simply use  ./gpio.sh in the terminal referring to https://raw.githubusercontent.com/anojalax/tos_tos/master/gpio.sh
+You can simply use  ./gpio.sh in the terminal referring to the [script file](https://raw.githubusercontent.com/anojalax/tos_tos/master/gpio.sh)
 
  
