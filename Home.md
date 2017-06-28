@@ -18,7 +18,7 @@ For more details refer [BCM2835 ARM Peripherals](https://www.raspberrypi.org/app
 To have a better understanding of this project, Please read [TOS on QEMU](https://github.com/yeqingyan/tos_tos/wiki/Guide-to-compile-install-TOS-on-QEMU) authored by [Alan Yan](https://github.com/yeqingyan)
 
 Simulator looks like below:
-[[Initial.png]]
+[[https://github.com/anojalax/GPIO_Simulator/blob/master/Initial.png]]
 
 # Coding Pi in C:
    I assume that the reader have a little knowledge on Operating System. The [file](https://github.com/anojalax/tos_tos/blob/master/source/gpio.c) can be edited as per your desire to reflect changes in the simulator.
