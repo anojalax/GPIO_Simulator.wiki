@@ -5,7 +5,7 @@
 * These lines are triggered by the setting of bits in the event detect status register.
 * GPIO has 41 registers:  All 32-bit each
 
-# PINS:
+# Pin Details:
 * Pins are either power points or GPIO
 * POWER pins are hard wired to 0V (GND), +3V3 or +5V. This cannot be changed.
 * GPIO pins can be set to either an input or an output
