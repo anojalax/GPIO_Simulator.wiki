@@ -56,7 +56,7 @@ On the terminal window of QEMU type gpio (I have used the name gpio for the proc
 Simulator gets updated with the inputs from files in OS.
 [[https://github.com/anojalax/GPIO_Simulator/blob/master/Initial.png]]
 
-The Up and Down arrows indicates the Pull Up or Pull Down states of each GPIO Pin. Refer [BCM2835](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf) Page 100 for working with PUD and GPPUDCLK registers. Below is a example for the same.
+The Up and Down arrows indicates the Pull Up or Pull Down states of each GPIO Pin. Refer [BCM2835](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf) Page 100 for working with PUD and GPPUDCLK registers. Below is an example for the same.
 
 Procedure:
 
@@ -65,10 +65,9 @@ Procedure:
       For Pull Down: At (GPIO_BASE + GPPUD_OFFSET  ) write 001 by masking
     2. Wait 150 cycles
     3. Write to GPPUDCLK(GPIO Pull-Up/Down Clock Register)
-    4. Wait 150 cycles*/
+    4. Wait 150 cycles
     5. Write to GPPUD to remove the control signal. 
-    6. Write to GPPUDCLK to remove the clock
-    *(GPIO_BASE + GPPUDCLK_OFFSET ) = 0;
+    6. Write to GPPUDCLK to remove the clock.      *(GPIO_BASE + GPPUDCLK_OFFSET ) = 0;
 
 Note:
 GPPUD_OFFSET  = 37 (0x94)      
