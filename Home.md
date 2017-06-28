@@ -4,6 +4,7 @@
 * GPIO peripheral has 3 dedicated interrupt lines. 
 * These lines are triggered by the setting of bits in the event detect status register.
 * GPIO has 41 registers:  All 32-bit each
+* [More Details](https://github.com/anojalax/GPIO_Simulator/blob/master/GPIO.pptx)
 
 # Pin Details:
 * Pins are either power points or GPIO
