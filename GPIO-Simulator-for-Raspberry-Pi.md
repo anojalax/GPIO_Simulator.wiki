@@ -19,3 +19,36 @@ For more details on chip refer https://www.raspberrypi.org/app/uploads/2012/02/B
 Simulator looks like below:
 [[Initial.png]]
 
+# Coding Pi in C:
+   I suppose the reader have a little knowledge on Operating System. The below file can be edited as per your desire to reflect changes in the simulator.
+https://github.com/anojalax/tos_tos/blob/master/source/gpio.c
+
+Sample Code:
+
+    void gpio_test() 
+    {
+        set_gpio_function(GPIO_PIN(2), GPIO_INPUT);
+        set_gpio_function(GPIO_PIN(17), GPIO_OUTPUT);
+        set_gpio(GPIO_PIN(2), GPIO_LOW);
+        set_gpio(GPIO_PIN(17), GPIO_LOW);
+
+       while (1) 
+       {
+	    if (read_gpio(GPIO_PIN(2)))
+	       set_gpio(GPIO_PIN(17),GPIO_HIGH);
+	    else
+	       set_gpio(GPIO_PIN(17),GPIO_LOW); 
+       }
+    }
+
+# Building the code:
+[Makefiles](https://github.com/anojalax/tos_tos/blob/master/Makefile) are already provided. Just use make command in the terminal.
+
+# Run the Code:
+   Since the connection between [QEMU](https://github.com/yeqingyan/tos_tos/wiki/Guide-to-compile-install-TOS-on-QEMU) is through socket TCP/IP, We have assigned QEMU to be the client and the GPIO Simulator as Server. So get the Simulator run first and later run the script file to run the virtualizer.
+
+     ~/qemu-tos/arm-softmmu/qemu-system-arm -s -M raspi -cpu arm1176 -kernel kernel.img -device usb-kbd -monitor stdio
+
+You can simply use  ./gpio.sh in the terminal referring to https://raw.githubusercontent.com/anojalax/tos_tos/master/gpio.sh
+
+ 
